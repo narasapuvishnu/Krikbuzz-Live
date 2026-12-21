@@ -4,7 +4,7 @@
 1. Go to [Render](https://render.com) -> **New +** -> **Web Service** (or **Blueprint** using `render.yaml`).
 2. Connect your GitHub repo: `narasapuvishnu/Krikbuzz-Live`.
 3. Configure:
-   - **Build Command**: `npm install && npm run build --workspace=shared && npm run build --workspace=server`
+   - **Build Command**: `npm install --include=dev && npm run build --workspace=shared && npm run build --workspace=server`
    - **Start Command**: `node server/dist/index.js`
    - **Health Check Path**: `/api/health`
 4. Set Environment Variables:
