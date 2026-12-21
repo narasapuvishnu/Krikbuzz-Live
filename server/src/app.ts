@@ -14,7 +14,7 @@ export function createApp() {
   app.use(helmet());
   app.use(
     cors({
-      origin: env.CLIENT_URL.split(',').map((s) => s.trim()),
+      origin: env.CLIENT_URL.split(',').map((s) => s.trim().replace(/\/+$/, '')),
       credentials: true,
     })
   );
